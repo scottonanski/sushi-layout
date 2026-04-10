@@ -1,0 +1,74 @@
+.subscription {
+  display: flex;
+  flex-direction: column;
+  padding-block: 64px;
+  background-color: var(--primary-color);
+  background-image: url('/assets/subscribe_bg.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  overflow: hidden;
+}
+
+.subscription h2 {
+  color: #fff;
+  font-family: var(----noto-japanese);
+  font-size: 88px;
+  font-weight: 900;
+  line-height: 123px;
+  text-align: center;
+}
+
+.subscription p {
+  color: rgba(255, 255, 255, 0.8);
+  font-family: var(----noto-japanese);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 36px;
+  margin-block-start: 32px;
+}
+
+.subscription__form {
+  display: flex;
+  gap: 10px;
+  margin-block-start: 40px;
+  min-inline-size: 480px;
+  padding-block-start: 14px;
+  padding-block-end: 14px;
+  padding-inline-start: 24px;
+  padding-inline-end: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 46px;
+}
+
+.subscription__form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-family: var(----noto-japanese);
+  font-size: 16px;
+  font-weight: 400px;
+  opacity: 0.5;
+  outline: none;
+}
+
+.subscription__form input::placeholder {
+  color: #fff;
+  opacity: 0.5;
+}
+
+.subscription__form button {
+  min-inline-size: 180px;
+  padding-block: 20px;
+  background: var(--black-400);
+  border: none;
+  border-radius: 46px;
+  color: #fff;
+  cursor: pointer;
+  font-family: var(----noto-japanese);
+  font-size: 16px;
+  font-weight: 900;
+  outline: none;
+  text-align: center;
+}
